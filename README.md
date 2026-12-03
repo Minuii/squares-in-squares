@@ -8,11 +8,11 @@ Each puzzle scores `L/√n − 1`, where `L` is the side of the tightest
 axis-aligned square around the packing. The leaderboard is the sum over all
 1000 puzzles, and lower is better.
 
-**Current score: 22.2569857321** on Kaggle (22.2569857322 locally), with 0
-puzzles rejected. The own-work file, 22.9888, was confirmed on Kaggle at
-22.9888002452. All 1000
-puzzles pass a check built from the metric's own rules, which predicted the
-Kaggle score to 1e-10.
+**Current local score: 22.2456800536**. The latest witness refresh improved
+37 puzzles. The local grader accepted all 37 replacements, and the other 963
+puzzles retain their previous coordinates. The previous submission scored
+22.2569857321 on Kaggle (22.2569857322 locally), with 0 puzzles rejected. The
+own-work file, 22.9888, was confirmed on Kaggle at 22.9888002452.
 
 | reference (2026-11-02) | score |
 |---|---:|
@@ -110,7 +110,14 @@ Code here is under the Apache License 2.0, see [`LICENSE`](LICENSE).
 - **Published packings.** The `n ≤ 324` packings in `best/`, and the lifted
   packings derived from them, come from
   [The Squares Project](https://github.com/jlevy/squares) and are used under
-  CC BY 4.0. Coordinates were normalised and expanded slightly.
+  CC BY 4.0. Coordinates were normalised and expanded slightly. The latest
+  refresh imports 36 packings from the [pinned witness catalogue][witnesses],
+  which records the original contributors for each packing. The 332-square
+  packing adds a standard L-shaped strip to [Joost de Winter's 297-square
+  construction][n297].
+
+[witnesses]: https://github.com/jlevy/squares/tree/da68599e606044f77396d2b26534a6d213e749e5/packing/witnesses/known-best
+[n297]: https://github.com/jlevy/squares/issues/977
 - **Grader logic.** `src/grader_check.py` follows Kaggle's
   [metric notebook](https://www.kaggle.com/code/metric/squares-in-squares),
   Apache 2.0.
